@@ -1,4 +1,4 @@
-# **Project Description**
+# Project Description
 
 WPF Message Box is a simple and free message box for WPF using MVVM pattern. Image, buttons, message, and caption can be set.
 
@@ -19,16 +19,20 @@ Error message with one Ok button:
 ![](Home_Error_Ok.png) 
 
 Information message with Ok and Cancel buttons:
-![](Home_Information_Ok_Cancel.png)
+
+![](/chriga/MessageBox/blob/master/docs/Home_Information_Ok_Cancel.png)
 
 Warning message with Yes and No buttons:
-![](Home_Warning_Yes_No.png) 
+
+![](/chriga/MessageBox/blob/master/docs/Home_Warning_Yes_No.png) 
 
 Question message with Yes, No and Cancel buttons:
-![](Home_Question_Yes_No_Cancel.png)
+
+![](/chriga/MessageBox/blob/master/docs/Home_Question_Yes_No_Cancel.png)
 
 Customized message with two buttons. Image and text of one button are customized. A longer message is displayed:
-![](Home_Customized.png)
+
+![](/chriga/MessageBox/blob/master/docs/Home_Customized.png)
 
 # Miscellaneous
 * You can also create your own View using the existing ViewModel
