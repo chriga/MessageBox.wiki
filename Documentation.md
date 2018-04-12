@@ -32,7 +32,7 @@ vm.Owner = this;
 vm.Show();
 ```
 
-![](Documentation_Customized2.png)
+![](/chriga/MessageBox/blob/master/docs/Documentation_Customized2.png)
 
 ## Taking result into account
 
